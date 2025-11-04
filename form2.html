@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" method="post">
+        <table border="1"> 
+            <tr>
+                <th>Information</th>
+                <th>Inputs Field</th>
+            </tr>
+            <tr>
+                <td><label for="name">Name:</label></td>
+                <td><input type="text" name="name" id="name" autofocus tabindex="1" required></td>
+            </tr>
+            <tr>
+                <td><label for="email">E_mail</label></td>
+                <td><input type="email" name="email" id="email" required tabindex="2"></td>
+            </tr>
+            <tr>
+                <td><label for="department" tabindex="3">department:</label></td>
+                <td><input type="radio" name="department" id="programming" value="programming">
+                     <label for="programming">programming</label><br>
+                    <input type="radio" name="department" id="networking" value="networking">
+                     <label for="networking">networking</label> 
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="gender" tabindex="4">gender</label>
+                </td>
+                <td><select name="gender" id="gender">
+                    <option value="male">male</option>
+                    <option value="female">female</option>
+                </select>
+            </td>
+            </tr>
+            <tr>
+                <td><label for="your notes"> your notes</label></td>
+                <td><textarea name="notes" id="notes" rows="5" cols="22" tabindex="14"></textarea></td>
+            </tr>
+            <tr>
+                <td><input type="reset" value="reset values"></td>
+                <td><input type="submit" value="send values"> </td>
+            </tr>
+
+        </table>
+    </form>
+</body>
+</html>

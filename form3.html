@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" method="post"></form>
+   
+    <h1>Basic HTML Form</h1>
+    <fieldset>
+        <legend>Name</legend>
+        <table>
+        <tr>
+            <td><label for="first name ">First Name</label></td>
+         <tr>
+
+           <td><input type="text" name="firstname" id="firstname" required tabindex="1"></td> 
+        </tr>
+            <tr>
+                <td><label for="last name">Last Name</label></td>
+            </tr>
+            <tr>
+            <td><input type="text" name="lastname" id="lastname" required tabindex="2"></td>
+            </tr>
+        </table>
+    </fieldset>
+    <fieldset>
+        <legend>Other Questions</legend>
+        <table>
+            <tr>Choose a drink:</tr>
+            <tr>
+                <td><input type="radio" name="drink" value="cofee" id="cofee" ></td>
+                <td><label for="drink">cofee</label></td>
+            </tr>
+              <tr>
+                <td><input type="radio" name="drink" value="tae" id="tae" ></td>
+                <td><label for="drink">tae</label></td>
+            </tr>
+              <tr>
+                <td><input type="radio" name="drink" value="hot chocolate" id="hot chocolate""></td>
+                <td><label for="drink">hot chocolate</label></td>
+            </tr>
+            <br>
+        </table>
+        <table>
+             <tr>What ice cream do you link?</tr>
+                <tr>
+                <td colspan="2">
+                    <input type="checkbox" name="ice" id="chocolate" required>
+                    <label for="ice">chocolate</label>
+                </td>
+            </tr>
+               <tr>
+                <td colspan="2">
+                    <input type="checkbox" name="chocolate pudding" id="chocolate pudding"  required>
+                    <label for="ice">chocolate pudding</label>
+                </td>
+            </tr>
+               <tr>
+                <td colspan="2">
+                    <input type="checkbox" name="ice" id="chocolate peanut butter" required>
+                    <label for="ice">chocolate peanut butter</label>
+                </td>
+            </tr>
+               <tr>
+                <td colspan="2">
+                    <input type="checkbox" name="ice" id="vanilla"  required>
+                    <label for="ice">vanilla</label>
+                </td>
+            </tr>
+                        </tr>
+               <tr>
+                <td colspan="2">
+                    <input type="checkbox" name="ice" id="strawberry" required>
+                    <label for="ice">strawberry</label>
+                </td>
+          
+        </table>
+        <table>
+            <tr>select school:</tr>
+            <tr>
+              <td>
+                    <select name="school" id="school" required >
+                        <option value="">alaowda</option>
+                        <option value="">alnukhba0</option>
+                        <option hidden selected>harvard</option>
+                    </select>
+                </td>
+                </tr>\
+        </table>
+        <table>
+              <tr>
+                <td><label for="Anything">Please provide comments:</label></td>
+                </tr>
+                <tr>
+                 <td><textarea name="notes" id="notes" rows="5" cols="22" tabindex="14"></textarea></td>
+            </tr>
+        </table>
+
+    </fieldset>
+         <tr>
+             <td><input type="submit" value="submit"></td>
+         </tr>
+
+</body>
+</html>

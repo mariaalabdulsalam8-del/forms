@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" method="post">
+        <table>
+            <h1>Registration form</h1>
+            <tr>
+                <td><label for="firstname">firstname:</label></td>
+                <td><input type="text" name="firstname" id="firstname" autofocus required tabindex="1" placeholder="enter your firstname"></td>
+                 <td><label for="lastname">lastname:</label></td>
+                <td><input type="text" name="lastname" id="lastname" required tabindex="1" placeholder="enter your lastname"></td>
+            </tr>
+            <tr>
+                <td><label for="Date of birth">Date of birth:</label></td>
+                <td><input type="date" name="Date of birth" id="Date of birt" required tabindex="2"></td>
+               <td>Gender:</td>
+               <td>
+                <input type="radio" name="Gender" id="male" value="male"  tabindex="3">
+                <label for="male">male</label>
+                <input type="radio" name="Gender" id="female" value="female" >
+                <label for="female">female</label>
+               </td>
+            </tr>
+            <tr>
+                <td><label for="phone">phone:</label></td>
+                <td><input type="tel" name="phone" id="phone" required tabindex="4"></td>
+                <td><label for="email">email:</label></td>
+                <td><input type="email" name="email" id="email" required tabindex="5"></td>
+            </tr>
+        </table>
+        <br>
+        <table>
+            <h2>Address</h2>
+            <tr >
+                <td colspan="10"><input type="text" placeholder="Street Address" tabindex="6" required aria-colspan=""></td>
+            </tr>
+            <tr>
+                <td colspan="2" ><input type="text" placeholder="Street Address line2" tabindex="7" required></td>
+            </tr>
+            <tr>
+                <td><input type="text" placeholder="city" tabindex="8" required ></td>
+                <td><input type="text" placeholder="state" tabindex="9" required ></td>
+            </tr>
+            <tr>
+                <td><input type="number" required placeholder="postal/zip cod" tabindex="10" ></td>
+                <td><select name="united" id="united" required tabindex="11">
+                    <OPtion value="SY">SYRIA</OPtion>
+                    <OPtion value="EG">Eygpt</OPtion>
+                    <OPtion value="in">india</OPtion>
+                    <Option hidden selected>United Kingdom</Option>
+                 </select></td>
+            </tr>
+            </table>
+            <table>
+              <tr>
+                <td><p><b>level of Education:</b></p></td>
+                <td><input type="checkbox" name="college" id="college" tabindex="11"></td>
+                <td><label for="college">college</label></td>
+                <td><input type="checkbox" name="bachelor" id="bachelor" tabindex="12"></td>
+                <td><label for="bachelor">bachelor`s degree</label></td>
+                <td><input type="checkbox" name="master" id="master" tabindex="13"></td>
+                <td><label for="master">master`s degree</label></td>
+            </tr>
+            </table>
+            <table>
+            <tr>
+                <td><label for="Anything">Anything else worth noting about you</label></td>
+                </tr>
+                <tr>
+                 <td><textarea name="notes" id="notes" rows="5" cols="22" tabindex="14"></textarea></td>
+            </tr>
+            </table>
+            <table>
+                <tr>
+                    <td><label for="password">password:</label></td>
+                    <td><input type="password" required tabindex="15"></td>
+                    <td><label for="confirt password">confirt password:</label></td>
+                    <td><input type="password" required tabindex="16"></td>
+                </tr>
+                <tr>
+                    <td><input type="submit" value="submit"></td>
+                </tr>
+            </table>
+            
+    </form>
+   
+</body>
+</html>
